@@ -1,0 +1,86 @@
+[
+  {
+    "logo": "/src/assets/images/logo-devlens.svg",
+    "name": "DevLens",
+    "id": "devlens",
+    "description": "Quickly inspect page layouts and visualize element boundaries.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-style-spy.svg",
+    "name": "StyleSpy",
+    "id": "stylespy",
+    "description": "Instantly analyze and copy CSS from any webpage element.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-speed-boost.svg",
+    "name": "SpeedBoost",
+    "id": "speedboost",
+    "description": "Optimizes browser resource usage to accelerate page loading.",
+    "isActive": false
+  },
+  {
+    "logo": "/src/assets/images/logo-json-wizard.svg",
+    "name": "JSONWizard",
+    "id": "jsonwizard",
+    "description": "Formats, validates, and prettifies JSON responses in-browser.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-tab-master-pro.svg",
+    "name": "TabMaster Pro",
+    "id": "tabmasterpro",
+    "description": "Organizes browser tabs into groups and sessions.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-viewport-buddy.svg",
+    "name": "ViewportBuddy",
+    "id": "viewportbuddy",
+    "description": "Simulates various screen resolutions directly within the browser.",
+    "isActive": false
+  },
+  {
+    "logo": "/src/assets/images/logo-markup-notes.svg",
+    "name": "Markup Notes",
+    "id": "markupnotes",
+    "description": "Enables annotation and notes directly onto webpages for collaborative debugging.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-grid-guides.svg",
+    "name": "GridGuides",
+    "id": "gridguides",
+    "description": "Overlay customizable grids and alignment guides on any webpage.",
+    "isActive": false
+  },
+  {
+    "logo": "/src/assets/images/logo-palette-picker.svg",
+    "name": "Palette Picker",
+    "id": "palettepicker",
+    "description": "Instantly extracts color palettes from any webpage.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-link-checker.svg",
+    "name": "LinkChecker",
+    "id": "linkchecker",
+    "description": "Scans and highlights broken links on any page.",
+    "isActive": true
+  },
+  {
+    "logo": "/src/assets/images/logo-dom-snapshot.svg",
+    "name": "DOM Snapshot",
+    "id": "domsnapshot",
+    "description": "Capture and export DOM structures quickly.",
+    "isActive": false
+  },
+  {
+    "logo": "/src/assets/images/logo-console-plus.svg",
+    "name": "ConsolePlus",
+    "id": "consoleplus",
+    "description": "Enhanced developer console with advanced filtering and logging.",
+    "isActive": true
+  }
+]

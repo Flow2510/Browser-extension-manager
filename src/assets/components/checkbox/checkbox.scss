@@ -1,0 +1,54 @@
+.checkbox{
+    width: 32px;
+    border-radius: 999px;
+    height: 18px;
+    position: relative;
+    background: var(--checkbox-background);
+    border: none;
+    transition: right 0.3s ease-in-out;
+    cursor: pointer;
+
+    &:active{
+        outline: 1px solid var(--outline);
+        outline-offset: 2px;
+    }
+    
+    &--active{
+        background: var(--checkbox-active);
+        width: 32px;
+        border-radius: 999px;
+        height: 18px;
+        position: relative;
+        border: none;
+        transition: right 0.3s ease-in-out;
+        cursor: pointer;
+
+        &:active{
+            outline: 1px solid var(--outline);
+            outline-offset: 2px;
+        }
+    }
+
+    &__dot{
+        position: absolute;
+        border-radius: 999px;
+        top: 2px;
+        right: 16px;
+        width: 14px;
+        height: 14px;
+        background: white;
+        transition: right 0.3s ease-in-out;pointer-events: none;
+        
+
+        &--active{
+            position: absolute;
+            border-radius: 999px;
+            top: 2px;
+            right: 2px;
+            width: 14px;
+            height: 14px;
+            background: white;
+            transition: right 0.3s ease-in-out;pointer-events: none;
+        }
+    }
+}

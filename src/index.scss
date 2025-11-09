@@ -1,0 +1,21 @@
+@use './assets/style/variables';
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 1rem;
+    background: var(--background-main);
+    font-family: "Noto Sans", sans-serif;
+}
+
+html{
+    color: var(--text-color);
+}
+
+main{
+    max-width: 1082px;
+    margin: auto;
+}

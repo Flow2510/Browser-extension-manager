@@ -1,0 +1,43 @@
+:root{
+    --background-main: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+    --background-item: rgb(255, 255, 255);
+    --text-color: hsl(227, 75%, 14%);
+    --border-color: hsl(217, 61%, 90%);
+    --background-button-header: hsl(0, 0%, 93%);
+    --background-button-header-hover: hsl(0, 0%, 78%);
+    --background-button: rgb(255, 255, 255);
+    --background-button-hover: hsl(3, 71%, 56%);
+    --border-header: hsl(217, 61%, 90%);
+    --card-button-background: rgb(255, 255, 255);
+    --card-button-background-active: hsl(0, 0%, 93%);
+    --outline: hsl(3, 71%, 56%);
+    --checkbox-background: hsl(0, 0%, 78%);
+    --checkbox-active: hsl(3, 77%, 44%);
+    --hover-card-button-background: hsl(3, 71%, 56%);
+    --hover-card-button-text: rgb(255, 255, 255);
+    --background-button-focus: rgb(255, 255, 255);
+    --background-button-active: hsl(3, 71%, 56%);
+    --background-button-active-hover: hsl(3, 77%, 44%);
+    --text-button-focus: hsl(227, 75%, 14%);
+}
+
+[data-theme='dark'] {
+    --background-main: linear-gradient(180deg, #040918 0%, #091540 100%);
+    --background-item: hsl(226, 25%, 17%);
+    --text-color: hsl(0, 0%, 100%);
+    --border-color: hsl(226, 11%, 37%);
+    --background-button-header: hsl(225, 23%, 24%);
+    --background-button-header-hover: hsl(226, 11%, 37%);
+    --background-button: hsl(225, 23%, 24%);
+    --border-header: hsl(226, 25%, 17%);
+    --card-button-background: rgb(255, 255, 255);
+    --checkbox-background: hsl(226, 11%, 37%);
+    --checkbox-active: hsl(3, 71%, 56%);
+    --hover-card-button-background: hsl(3, 77%, 44%);
+    --hover-card-button-text: hsl(226, 25%, 17%);
+    --background-button-active: hsl(3, 77%, 44%);
+    --background-button-hover: hsl(226, 11%, 37%);
+    --card-button-background-active: hsl(226, 11%, 37%);
+    --background-button-focus: hsl(226, 11%, 37%);
+    --text-button-focus: rgb(255, 255, 255);
+}

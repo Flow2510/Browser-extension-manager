@@ -1,0 +1,29 @@
+.header{
+    display: flex;
+    max-width: 1082px;
+    margin: auto;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--background-item);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-header);
+    box-shadow: 0.1rem 0.1rem 0.1rem rgba(156, 156, 156, 0.15);
+
+    &__logo{
+        max-width: 160px;
+    }
+
+    &__button{
+        border: none;
+        padding: 0.6rem 0.8rem;
+        border-radius: 0.5rem;
+        background: var(--background-button-header);
+        cursor: pointer;
+
+        &:hover{
+            background: var(--background-button-header-hover);
+        }
+    }
+}
